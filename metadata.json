@@ -1,0 +1,8 @@
+{
+  "name": "Echo_Path",
+  "description": "An accessibility-focused ambient awareness app that converts camera frames into semantic context cues using haptics and audio.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
